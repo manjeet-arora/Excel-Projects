@@ -1,4 +1,4 @@
-# 📊 Excel Practice Projects
+# 📊 Excel  Projects
 
 A structured collection of Microsoft Excel dashboards, automated business forms, operational trackers, and hands-on formula and data transformation practice workbooks.
 
